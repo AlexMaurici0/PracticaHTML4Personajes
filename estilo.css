@@ -4,6 +4,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    text-decoration: none;
 }
 
 
@@ -46,11 +47,12 @@ nav a{
 h3{
      font-family: "Capriola", sans-serif;
      color: rgb(37, 37, 37);
+
 }
 
 nav a:hover{
-    background-color: aqua;
-    color: black;
+    background-color: rgb(255, 137, 78);
+    color: rgb(0, 0, 0);
     transform: scale(1.1);
     
 }
@@ -58,7 +60,7 @@ nav a:hover{
 main{
     width: 1366px;
     height: 2000px;
-    background-color:rgb(252, 158, 124);
+    background-color:rgb(40, 148, 202);
     margin: 0 auto;
     /*background-image: url(image/wallpaper.png);*/
     background-size:contain;
@@ -95,12 +97,13 @@ main{
     float: left;
     margin-left: 33px;
     padding: 30px;
-    background-color:rgb(162, 221, 255);
+    background-color:rgb(255, 235, 190);
+    border: 15px dashed rgb(173, 108, 62);
 }
 
 .info h3{
     font-size: 1.8rem;
-    margin: 20px;
+    margin: 20px 0;
     
 }
 
@@ -114,20 +117,32 @@ main{
 
 footer{
     width: 1366px;
-    height: 200px;
+    height: auto;
     background-color:coral;
     margin: 0 auto;
+    padding: 20px;
 }
 
 footer img{
-    height: 50%;
-    margin-left: 40px;
+    height: 120px;
+   
 }
 
 footer a{
-    color:black ;
+    color:whitesmoke ;
     text-decoration: none;
-    padding: 15px 20px;
+    padding-top: 10px;
     transition: .2s;
-    text-align: center;
+    display: block;
 }
+
+footer a:hover{
+    text-decoration: underline;
+    font-size: large;
+
+}
+
+footer p{
+    color: whitesmoke;
+}
+
